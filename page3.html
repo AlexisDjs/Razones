@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lo que me gusta de ti</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ff7b5a;
+      --card:#ffffff; 
+      --accent:#e85b7a; 
+      --muted:#6b6b6b;
+    }
+    *{box-sizing:border-box;}
+    body{
+      font-family:Montserrat,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:var(--bg);
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .card{
+      background:var(--card);
+      max-width:760px;
+      width:100%;
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      padding:42px;
+      text-align:center;
+      position:relative;   /* para posicionar la imagen */
+    }
+    /* -------- Encabezado -------- */
+    .header{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      margin-bottom:20px;
+    }
+    /* Imagen girasol posicionada en esquina superior izquierda */
+    .flower{
+      position:absolute;
+      top:20px;
+      left:20px;
+      width:160px;       /* más grande */
+      height:160px;
+    }
+    h1{
+      font-family:'Playfair Display', serif;
+      margin:0;
+      font-size:42px;    /* título más grande */
+      color:var(--accent);
+    }
+    .texto{
+      font-size:18px;
+      line-height:1.6;
+      color:#222;
+      margin-top:14px;
+      text-align:left;
+    }
+    .boton-regresar{
+      display:inline-block;
+      margin-top:30px;
+      background:var(--accent);
+      color:white;
+      padding:12px 20px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      transition:background 0.3s;
+    }
+    .boton-regresar:hover{
+      background:#d94b67;
+    }
+    @media (max-width:640px){
+      .card{padding:24px;}
+      h1{font-size:32px;}
+      .flower{width:90px;height:90px;top:15px;left:15px;}
+      .texto{font-size:16px;}
+    }
+
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <img src="imagenes/novios.jpeg" alt="Girasol" class="flower">
+      <h1>Lo que me gusta de ti</h1>
+    </div>
+
+    <article class="texto">
+<p>-</p>
+<p>-</p>
+<p>Tu forma de escucharme sin juzgar.</p>
+<p>Cómo me entiendes incluso cuando no digo nada.</p>
+<p>La paz que me das cuando estoy contigo.</p>
+<p>Tu risa que ilumina cualquier momento.</p>
+<p>La forma en que me inspiras a ser mejor persona.</p>
+<p>Tu paciencia conmigo cuando me equivoco.</p>
+<p>La manera en que me apoyas en mis sueños.</p>
+<p>Cómo transformas un día malo en uno bueno con tu presencia.</p>
+<p>Tu ternura al hablarme con cariño.</p>
+<p>Tus abrazos que me hacen sentir en casa.</p>
+<p>Lo mucho que confías en mí.</p>
+<p>Cómo siempre tienes palabras que me levantan.</p>
+<p>Lo especial que me haces sentir solo con mirarme.</p>
+<p>La seguridad que me das cuando estoy contigo.</p>
+<p>Tu sentido del humor que me contagia.</p>
+<p>Tu forma de cuidar de mí sin que lo pida.</p>
+<p>Cómo me motivas a seguir adelante.</p>
+<p>La complicidad que tenemos en nuestras miradas.</p>
+<p>La forma en que haces que cada momento sea único.</p>
+<p>Cómo conviertes lo simple en algo inolvidable.</p>
+<p>Tu sinceridad, que siempre valoro.</p>
+<p>La manera en que me haces sentir amado todos los días.</p>
+<p>Tus ocurrencias que me sacan una sonrisa.</p>
+<p>Cómo compartes tus sueños conmigo.</p>
+<p>El cariño con el que me hablas de las cosas que amas.</p>
+<p>Tu capacidad para calmarme con solo estar cerca.</p>
+<p>La pasión que pones en todo lo que haces.</p>
+<p>Lo fuerte que eres en los momentos difíciles.</p>
+<p>La dulzura con la que me tratas.</p>
+<p>Cómo me haces sentir que soy suficiente.</p>
+<p>Tu manera de enseñarme cosas nuevas.</p>
+<p>La forma en que confías en nuestro futuro.</p>
+<p>Tu capacidad de sorprenderme siempre.</p>
+<p>Lo especial que haces cualquier detalle, por pequeño que sea.</p>
+<p>El brillo que tienes cuando hablas con entusiasmo.</p>
+<p>Tus ojos, que me hipnotizan cada vez que los miro.</p>
+<p>Tu sonrisa, que es la más hermosa que he visto.</p>
+<p>Tus manos, que me transmiten calor y ternura.</p>
+<p>Tu cabello, que adoro acariciar y perderme en él.</p>
+<p>Tu voz, que tiene la magia de calmarme y de hacerme sonreír cada vez que la escucho.</p>
+    </article>
+
+    <a href="index.html" class="boton-regresar">Regresar al menú</a>
+  </main>
+</body>
+</html>

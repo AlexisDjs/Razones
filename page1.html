@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Te amo por...</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ff7b5a;
+      --card:#ffffff; 
+      --accent:#e85b7a; 
+      --muted:#6b6b6b;
+    }
+    *{box-sizing:border-box;}
+    body{
+      font-family:Montserrat,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:var(--bg);
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .card{
+      background:var(--card);
+      max-width:760px;
+      width:100%;
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      padding:42px;
+      text-align:center;
+      position:relative;   /* para posicionar la imagen */
+    }
+    /* -------- Encabezado -------- */
+    .header{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      margin-bottom:20px;
+    }
+    /* Imagen girasol posicionada en esquina superior izquierda */
+    .flower{
+      position:absolute;
+      top:20px;
+      left:20px;
+      width:130px;       /* más grande */
+      height:130px;
+    }
+    h1{
+      font-family:'Playfair Display', serif;
+      margin:0;
+      font-size:42px;    /* título más grande */
+      color:var(--accent);
+    }
+    .texto{
+      font-size:18px;
+      line-height:1.6;
+      color:#222;
+      margin-top:14px;
+      text-align:left;
+    }
+    .boton-regresar{
+      display:inline-block;
+      margin-top:30px;
+      background:var(--accent);
+      color:white;
+      padding:12px 20px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      transition:background 0.3s;
+    }
+    .boton-regresar:hover{
+      background:#d94b67;
+    }
+    @media (max-width:640px){
+      .card{padding:24px;}
+      h1{font-size:32px;}
+      .flower{width:90px;height:90px;top:15px;left:15px;}
+      .texto{font-size:16px;}
+    }
+
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <img src="imagenes/girasol.jpeg" alt="Girasol" class="flower">
+      <h1>Te amo por...</h1>
+    </div>
+
+    <article class="texto">
+<p>-</p>
+    <p>Desde que llegaste a mi vida todo tiene un brillo distinto. Te amo porque en ti encontré mi lugar seguro, esa paz que me envuelve incluso en los días más difíciles. Amo la forma en que tu risa ilumina mi mundo y cómo tu voz tiene el poder de calmar mis tormentas.</p>
+
+      <p>Me haces sentir vivo, como si cada instante a tu lado fuese un regalo que no quiero soltar jamás. Cuando te miro, mi corazón late con fuerza y siento un calor indescriptible que recorre todo mi cuerpo, como si tu sola presencia fuese la razón de que exista la belleza en mi vida.</p>
+
+      <p>Te amo porque contigo aprendí que el amor no se trata solo de palabras bonitas, sino de pequeños detalles, de miradas que hablan sin pronunciar nada, de abrazos que lo dicen todo. A tu lado el tiempo se detiene y el mundo deja de importar, porque mi felicidad se resume en estar contigo.</p>
+
+      <p>Me haces sentir completo, amado, inspirado. Eres mi refugio, mi motivación y mi mayor sueño. No hay día en el que no agradezca por ti, porque eres lo más hermoso que la vida me regaló, y mi corazón no conoce otra forma de latir que no sea por ti.</p>
+    </article>
+
+    <a href="index.html" class="boton-regresar">Regresar al menú</a>
+  </main>
+</body>
+</html>

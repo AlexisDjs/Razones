@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Estoy contigo por...</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ff7b5a;
+      --card:#ffffff; 
+      --accent:#e85b7a; 
+      --muted:#6b6b6b;
+    }
+    *{box-sizing:border-box;}
+    body{
+      font-family:Montserrat,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:var(--bg);
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .card{
+      background:var(--card);
+      max-width:860px;
+      width:200%;
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      padding:42px;
+      text-align:center;
+      position:relative;   /* para posicionar la imagen */
+    }
+    /* -------- Encabezado -------- */
+    .header{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      margin-bottom:20px;
+    }
+    /* Imagen girasol posicionada en esquina superior izquierda */
+    .flower{
+      position:absolute;
+      top:20px;
+      left:20px;
+      width:180px;       /* más grande */
+      height:180px;
+    }
+    h1{
+      font-family:'Playfair Display', serif;
+      margin:0;
+      font-size:42px;    /* título más grande */
+      color:var(--accent);
+    }
+    .texto{
+      font-size:18px;
+      line-height:1.6;
+      color:#222;
+      margin-top:14px;
+      text-align:left;
+    }
+    .boton-regresar{
+      display:inline-block;
+      margin-top:30px;
+      background:var(--accent);
+      color:white;
+      padding:12px 20px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      transition:background 0.3s;
+    }
+    .boton-regresar:hover{
+      background:#d94b67;
+    }
+    @media (max-width:640px){
+      .card{padding:24px;}
+      h1{font-size:32px;}
+      .flower{width:90px;height:90px;top:15px;left:15px;}
+      .texto{font-size:16px;}
+    }
+
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <img src="imagenes/gatos2.jpeg" alt="Girasol" class="flower">
+      <h1>Estoy contigo por...</h1>
+    </div>
+
+    <article class="texto">
+<p>-</p>
+<p>-</p>
+<p>Estoy contigo por la tranquilidad que llegas a traerme en medio del ruido.</p>
+<p>Estoy contigo por cómo tu mirada convierte lo cotidiano en algo extraordinario con solo un gesto haces que todo tenga sentido.</p>
+<p>Estoy contigo por tus manos, que me sostienen cuando flaqueo y me hablan sin palabras, al rozarme provocan un calor en mi pecho que no consigue describir ningún idioma.</p>
+<p>Estoy contigo por tus risas que son pequeñas luces que dispersan mis sombras cuando ríes, el mundo se vuelve más sencillo y mis problemas parecen menos pesados.</p>
+<p>Estoy contigo por las conversaciones profundas y por las tonterías que compartimos en ambas encuentro la misma complicidad, la misma verdad.</p>
+<p>Estoy contigo por cómo me inspiras a ser mejor sin pedirlo, por la paciencia con la que aceptas mis fallos y la forma en que celebras mis aciertos como si fueran tuyos.</p>
+<p>Estoy contigo por los abrazos que curan y los silencios que no incomodan a tu lado aprendí que no hace falta llenar cada momento para sentirnos completos.</p>
+<p>Estoy contigo porque amar no es solo emoción es decisión diaria, es elegir permanecer aún cuando las cosas no son perfectas, y yo elijo permanecer contigo, hoy y en todos los días que pueda soñar a tu lado.</p>
+<p>Estoy contigo por muchas razones que no tienen fin por que Te amo como no tienes idea</p> 
+    </article>
+
+    <a href="index.html" class="boton-regresar">Regresar al menú</a>
+  </main>
+</body>
+</html>

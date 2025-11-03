@@ -1,0 +1,122 @@
+/* ====== ESTILO GLOBAL ====== */
+body {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #ff7b5a;      /* Fondo rojo principal */
+  color: #fff;
+}
+
+/* ====== ENCABEZADO (imagen + título) ====== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 20px;
+}
+
+.header img {
+  width: 70px;         /* Tamaño del girasol */
+  height: auto;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-style: italic;   /* Título en cursiva */
+  color: #fff;
+}
+
+/* ====== MENÚ PRINCIPAL (index.html) ====== */
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.imagen-principal {
+  max-width: 200px;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+/* Botones del menú */
+.botones {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.recuadro {
+  background: #ffffff;
+  color: #ff7b5a;
+  text-align: center;
+  padding: 15px;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: background 0.3s;
+  font-style: italic;       /* Texto del botón en cursiva */
+}
+
+.recuadro:hover {
+  background: #ffe0d6;
+}
+
+/* ====== PÁGINAS INTERNAS (page1–4.html) ====== */
+.contenedor-nota {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.nota {
+  background: #ff4d4d;
+  color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 90%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  margin-bottom: 20px;
+  font-style: italic;       /* Nota en cursiva */
+  line-height: 1.6;
+}
+
+/* Botón de regreso */
+.boton-regresar {
+  background: #ffffff;
+  color: #ff7b5a;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+  font-style: italic;
+}
+
+.boton-regresar:hover {
+  background: #ffe0d6;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (min-width: 600px) {
+  .botones {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 800px) {
+  .header h1 {
+    font-size: 2.2rem;   /* Título más grande en pantallas grandes */
+  }
+}

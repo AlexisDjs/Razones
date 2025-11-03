@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Susurros de tu piel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ff7b5a;
+      --card:#ffffff; 
+      --accent:#e85b7a; 
+      --muted:#6b6b6b;
+    }
+    *{box-sizing:border-box;}
+    body{
+      font-family:Montserrat,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:var(--bg);
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .card{
+      background:var(--card);
+      max-width:760px;
+      width:100%;
+      border-radius:18px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      padding:42px;
+      text-align:center;
+      position:relative;
+    }
+    .header{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      margin-bottom:20px;
+    }
+    .flower{
+      position:absolute;
+      top:20px;
+      left:20px;
+      width:155px;
+      height:150px;
+    }
+    h1{
+      font-family:'Playfair Display', serif;
+      margin:0 0 10px;
+      font-size:42px;
+      color:var(--accent);
+    }
+    .texto{
+      font-size:18px;
+      line-height:1.8;
+      color:#222;
+      text-align:center;           /* centra el texto */
+    }
+    .estrofa{
+      margin:0 0 24px;             /* espacio entre estrofas */
+    }
+    .boton-regresar{
+      display:inline-block;
+      margin-top:30px;
+      background:var(--accent);
+      color:white;
+      padding:12px 20px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      transition:background 0.3s;
+    }
+    .boton-regresar:hover{
+      background:#d94b67;
+    }
+    @media (max-width:640px){
+      .card{padding:24px;}
+      h1{font-size:32px;}
+      .flower{width:90px;height:90px;top:15px;left:15px;}
+      .texto{font-size:16px;}
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <img src="imagenes/susurro.jpeg" alt="Girasol" class="flower">
+      <h1>Susurros de tu piel</h1>
+    </div>
+
+    <article class="texto">
+      <div class="estrofa">
+        Entre la brisa encuentro tu mirada,<br>
+        un faro de calma en mi tormenta.<br>
+        Tus manos, refugio que todo lo guarda,<br>
+        dan a mi mundo la paz que me alienta.
+      </div>
+
+      <div class="estrofa">
+        Tus ojos son dos luceros<br>
+        que guían mis pasos perdidos;<br>
+        en cada latido sincero<br>
+        descubro mundos escondidos.
+      </div>
+
+      <div class="estrofa">
+        Cada palabra tuya es melodía,<br>
+        un canto que despierta amaneceres.<br>
+        Tu risa es brisa que me envuelve,<br>
+        un hechizo que jamás se quiebra.<br>
+        Cuando tu voz me sostiene,<br>
+        mi corazón se desborda y responde.
+      </div>
+
+      <div class="estrofa">
+        Y cuando la noche cubre los sentidos,<br>
+        el silencio arde en promesa.<br>
+        Mi piel recorre el mapa de tu alma,<br>
+        y en un solo roce… el fuego se hace presencia.
+      </div>
+    </article>
+
+    <a href="index.html" class="boton-regresar">Regresar al menú</a>
+  </main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Principal</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ======== Ajustes extra para centrar todo el contenido ======== */
+    body.fondo-principal {
+      display: flex;
+      justify-content: center;      /* centra en eje horizontal */
+      align-items: center;          /* centra en eje vertical */
+      min-height: 100vh;            /* ocupa toda la altura de la ventana */
+      margin: 0;
+    }
+
+    /* Contenedor principal en el centro */
+    .contenedor-menu {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 30px;
+    }
+
+    .contenedor-menu h1 {
+      color: white;
+      font-size: 2rem;
+      margin: 0;
+      font-weight: bold;
+    }
+
+    /* Recuadros ya definidos en style.css, solo refinamos tamaño */
+    .botones {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+      width: 100%;
+      max-width: 300px;
+    }
+
+    @media (min-width: 600px) {
+      .botones {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body class="fondo-principal">
+  <div class="contenedor-menu">
+    <img src="imagenes/imagen1.jpeg" alt="gatito" class="imagen-principal">
+    <div class="botones">
+      <a href="page1.html" class="recuadro">Te amo por...</a>
+      <a href="page2.html" class="recuadro">Estoy contigo por...</a>
+      <a href="page3.html" class="recuadro">Lo que me gusta de ti</a>
+      <a href="page4.html" class="recuadro">??</a>
+    </div>
+  </div>
+</body>
+</html>
